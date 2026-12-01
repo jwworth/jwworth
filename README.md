@@ -50,15 +50,15 @@ profiles:
 
 Blog posts:
 <!-- BLOG-POST-LIST:START -->
+- [My Blog's Architecture](https://jakeworth.com/posts/my-blogs-architecture/) - December 1, 2026
+- [Fizz Buzz Without Division](https://jakeworth.com/posts/fizz-buzz-without-division/) - November 29, 2026
 - [Monochrome Green iTerm Terminal](https://jakeworth.com/posts/monochrome-green-iterm-terminal/) - November 24, 2026
-- [Prompts for Blogvent](https://jakeworth.com/posts/prompts-for-blogvent/) - November 23, 2026
-- [Thoughts on Microsoft Teams](https://jakeworth.com/posts/thoughts-on-microsoft-teams/) - October 24, 2026
 <!-- BLOG-POST-LIST:END -->
 
 TILs:
 
 <!-- TIL-LIST:START -->
+- [Echoing a Case for TOML](https://jakeworth.com/tils/echoing-a-case-for-toml/) - November 30, 2026
 - [Printing Multiple Months in ncal](https://jakeworth.com/tils/printing-multiple-months-in-ncal/) - November 28, 2026
 - [Building With a Product Markdown File](https://jakeworth.com/tils/building-with-a-product-markdown-file/) - November 25, 2026
-- [Kill Tmux Session From Session Tree](https://jakeworth.com/tils/kill-tmux-session-from-session-tree/) - November 20, 2026
 <!-- TIL-LIST:END -->
