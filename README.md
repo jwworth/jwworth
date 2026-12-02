@@ -50,9 +50,9 @@ profiles:
 
 Blog posts:
 <!-- BLOG-POST-LIST:START -->
+- [Jumping With Autojump](https://jakeworth.com/posts/jumping-with-autojump/) - December 2, 2026
 - [My Blog's Architecture](https://jakeworth.com/posts/my-blogs-architecture/) - December 1, 2026
 - [Fizz Buzz Without Division](https://jakeworth.com/posts/fizz-buzz-without-division/) - November 29, 2026
-- [Monochrome Green iTerm Terminal](https://jakeworth.com/posts/monochrome-green-iterm-terminal/) - November 24, 2026
 <!-- BLOG-POST-LIST:END -->
 
 TILs:
