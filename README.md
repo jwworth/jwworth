@@ -50,9 +50,9 @@ profiles:
 
 Blog posts:
 <!-- BLOG-POST-LIST:START -->
+- [Finding Efficiencies With typeless](https://jakeworth.com/posts/finding-efficiences-with-typeless/) - December 3, 2026
 - [Jumping With Autojump](https://jakeworth.com/posts/jumping-with-autojump/) - December 2, 2026
 - [My Blog's Architecture](https://jakeworth.com/posts/my-blogs-architecture/) - December 1, 2026
-- [Fizz Buzz Without Division](https://jakeworth.com/posts/fizz-buzz-without-division/) - November 29, 2026
 <!-- BLOG-POST-LIST:END -->
 
 TILs:
