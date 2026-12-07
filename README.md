@@ -50,9 +50,9 @@ profiles:
 
 Blog posts:
 <!-- BLOG-POST-LIST:START -->
+- [The Reliable Classnames Library](https://jakeworth.com/posts/the-reliable-classnames-libary/) - December 6, 2026
+- [Applying the Testing Trophy](https://jakeworth.com/posts/applying-the-testing-trophy/) - December 5, 2026
 - [Better Logging with Objects](https://jakeworth.com/posts/better-logging-with-objects/) - December 4, 2026
-- [Finding Efficiencies With typeless](https://jakeworth.com/posts/finding-efficiences-with-typeless/) - December 3, 2026
-- [Jumping With Autojump](https://jakeworth.com/posts/jumping-with-autojump/) - December 2, 2026
 <!-- BLOG-POST-LIST:END -->
 
 TILs:
