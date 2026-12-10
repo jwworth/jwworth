@@ -50,9 +50,9 @@ profiles:
 
 Blog posts:
 <!-- BLOG-POST-LIST:START -->
+- [Refactoring a Code Exercise](https://jakeworth.com/posts/refactoring-a-js-code-exercise/) - December 10, 2026
+- [Reading JavaScript's 'some'](https://jakeworth.com/posts/reading-javascripts-array-prototype-some/) - December 9, 2026
 - [A Sharp Edge of Ruby](https://jakeworth.com/posts/a-sharp-edge-of-ruby/) - December 8, 2026
-- [Commemorating Stack Overflow](https://jakeworth.com/posts/commemorating-stack-overflow/) - December 7, 2026
-- [The Reliable Classnames Library](https://jakeworth.com/posts/the-reliable-classnames-libary/) - December 6, 2026
 <!-- BLOG-POST-LIST:END -->
 
 TILs:
