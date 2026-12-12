@@ -50,9 +50,9 @@ profiles:
 
 Blog posts:
 <!-- BLOG-POST-LIST:START -->
+- [Polymorphism in 250 Words](https://jakeworth.com/posts/polymorphism-in-250-words/) - December 12, 2026
 - [Better Error Handling in a Proxy](https://jakeworth.com/posts/better-error-handling-in-a-proxy/) - December 11, 2026
 - [Refactoring a Code Exercise](https://jakeworth.com/posts/refactoring-a-js-code-exercise/) - December 10, 2026
-- [Reading JavaScript's 'some'](https://jakeworth.com/posts/reading-javascripts-array-prototype-some/) - December 9, 2026
 <!-- BLOG-POST-LIST:END -->
 
 TILs:
