@@ -50,9 +50,9 @@ profiles:
 
 Blog posts:
 <!-- BLOG-POST-LIST:START -->
+- [Good Commit Messages That Last](https://jakeworth.com/posts/good-commit-messages-that-last/) - December 15, 2026
+- [Being Boring with Rails](https://jakeworth.com/posts/being-boring-with-rails/) - December 14, 2026
 - [My .psqlrc](https://jakeworth.com/posts/my-psqlrc/) - December 13, 2026
-- [Polymorphism in 250 Words](https://jakeworth.com/posts/polymorphism-in-250-words/) - December 12, 2026
-- [Better Error Handling in a Proxy](https://jakeworth.com/posts/better-error-handling-in-a-proxy/) - December 11, 2026
 <!-- BLOG-POST-LIST:END -->
 
 TILs:
