@@ -50,9 +50,9 @@ profiles:
 
 Blog posts:
 <!-- BLOG-POST-LIST:START -->
+- [Learning Every Day](https://jakeworth.com/posts/learning-every-day/) - December 16, 2026
 - [Good Commit Messages That Last](https://jakeworth.com/posts/good-commit-messages-that-last/) - December 15, 2026
 - [Being Boring with Rails](https://jakeworth.com/posts/being-boring-with-rails/) - December 14, 2026
-- [My .psqlrc](https://jakeworth.com/posts/my-psqlrc/) - December 13, 2026
 <!-- BLOG-POST-LIST:END -->
 
 TILs:
