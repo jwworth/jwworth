@@ -50,9 +50,9 @@ profiles:
 
 Blog posts:
 <!-- BLOG-POST-LIST:START -->
+- [Refactoring Without Tests](https://jakeworth.com/posts/refactoring-without-tests/) - December 18, 2026
 - [On Being a Meat Proxy](https://jakeworth.com/posts/on-being-a-meat-proxy/) - December 17, 2026
 - [Learning Every Day](https://jakeworth.com/posts/learning-every-day/) - December 16, 2026
-- [Good Commit Messages That Last](https://jakeworth.com/posts/good-commit-messages-that-last/) - December 15, 2026
 <!-- BLOG-POST-LIST:END -->
 
 TILs:
