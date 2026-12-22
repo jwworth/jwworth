@@ -50,9 +50,9 @@ profiles:
 
 Blog posts:
 <!-- BLOG-POST-LIST:START -->
+- [Three Technical Blogs I Read](https://jakeworth.com/posts/three-technical-blogs/) - December 21, 2026
 - [Walking Through Technical Problems](https://jakeworth.com/posts/walking-through-technical-problems/) - December 20, 2026
 - [On Removing Dependencies](https://jakeworth.com/posts/on-removing-dependencies/) - December 19, 2026
-- [Refactoring Without Tests](https://jakeworth.com/posts/refactoring-without-tests/) - December 18, 2026
 <!-- BLOG-POST-LIST:END -->
 
 TILs:
