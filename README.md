@@ -50,15 +50,15 @@ profiles:
 
 Blog posts:
 <!-- BLOG-POST-LIST:START -->
-- [Three Technical Blogs I Read](https://jakeworth.com/posts/three-technical-blogs/) - December 21, 2026
-- [Walking Through Technical Problems](https://jakeworth.com/posts/walking-through-technical-problems/) - December 20, 2026
-- [On Removing Dependencies](https://jakeworth.com/posts/on-removing-dependencies/) - December 19, 2026
+- [Blogvent Wrap-Up 2026](https://jakeworth.com/posts/blogvent-wrap-up-2026/) - December 22, 2026
+- [Writing Without a Harness](https://jakeworth.com/posts/writing-without-a-harness/) - December 22, 2026
+- [TypeNotes Revisited](https://jakeworth.com/posts/typesnotes-revisited/) - December 22, 2026
 <!-- BLOG-POST-LIST:END -->
 
 TILs:
 
 <!-- TIL-LIST:START -->
+- [Skipping Husky Hooks](https://jakeworth.com/tils/skipping-husky-hooks/) - December 22, 2026
 - [Echoing a Case for TOML](https://jakeworth.com/tils/echoing-a-case-for-toml/) - November 30, 2026
 - [Printing Multiple Months in ncal](https://jakeworth.com/tils/printing-multiple-months-in-ncal/) - November 28, 2026
-- [Building With a Product Markdown File](https://jakeworth.com/tils/building-with-a-product-markdown-file/) - November 25, 2026
 <!-- TIL-LIST:END -->
